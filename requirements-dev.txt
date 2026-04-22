@@ -9,7 +9,7 @@ mknotebooks
 mkrefs >= 0.2.0
 mypy
 nbconvert
-notebook >= 6.1.5
+notebook >= 7.5.5
 pipdeptree
 pre-commit
 pylint >= 2.7.0
