@@ -1,4 +1,4 @@
-graphviz >= 0.13
+graphviz >= 0.21
 icecream >= 2.1
 networkx >= 2.2
 pygments >= 2.7.4
